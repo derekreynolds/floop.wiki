@@ -3,7 +3,7 @@ Development
 
 Tools
 -----
-Spring IDE STS 3.6
+Spring IDE STS 3.6.
 Sublime Text 3 
 Maven 3
 Mongo 3.6
