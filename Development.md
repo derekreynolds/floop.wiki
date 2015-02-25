@@ -9,7 +9,7 @@ Sublime Text 3
 
 Maven 3
 
-Mongo 3.6
+Mongo 2.6
 
 Node.js
  
