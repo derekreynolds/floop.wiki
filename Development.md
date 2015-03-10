@@ -17,6 +17,17 @@ grunt
 
 bower
 
+Javascript Libraries
+--------------------
+[Angular](https://angularjs.org/)
+[Lodash](https://lodash.com/)
+[Underscore.String](http://epeli.github.io/underscore.string/)
+[Restangular](https://github.com/mgonto/restangular)
+
+Java Libraries
+--------------
+[Spring Framework](http://projects.spring.io/spring-framework/)  
+[Spring Boot](http://projects.spring.io/spring-boot/)
 
 Running
 -------
