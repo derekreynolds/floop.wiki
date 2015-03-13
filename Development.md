@@ -20,9 +20,13 @@ bower
 Javascript Libraries
 --------------------
 [Angular](https://angularjs.org/)
+
 [Lodash](https://lodash.com/)
+
 [Underscore.String](http://epeli.github.io/underscore.string/)
+
 [Restangular](https://github.com/mgonto/restangular)
+
 [Moment](http://momentjs.com/)
 
 Java Libraries
