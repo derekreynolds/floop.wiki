@@ -32,7 +32,9 @@ Javascript Libraries
 Java Libraries
 --------------
 [Spring Framework](http://projects.spring.io/spring-framework/)  
+
 [Spring Boot](http://projects.spring.io/spring-boot/)
+
 [Spring Data Mongo](http://projects.spring.io/spring-data-mongodb/)
 
 Running
